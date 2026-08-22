@@ -1,4 +1,4 @@
-# Google Pay's Trademark Logo 1200x1200 | (Holloway) Chew, Kean Ho's Creative Visuals
+# Google Pay's Trademark 1200x1200 Logo | (Holloway) Chew, Kean Ho's Creative Visuals
 
 [![logo](/share/icons/chewkeanho/trademarks/google-pay_1200x1200.svg)](#)
 
@@ -167,7 +167,7 @@ Unless otherwise specified in writing, you **MUST** attribute back to the
 creator(s) as follows:
 
 ```
-Title: Google Pay's Trademark Logo 1200x1200
+Title: Google Pay's Trademark 1200x1200 Logo
 Creators: Google LLC
 Packaged-By: (Holloway) Chew, Kean Ho
 Contact: hello@chewkeanho.com
